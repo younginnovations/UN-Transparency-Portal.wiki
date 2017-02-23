@@ -24,7 +24,7 @@ It is recommended that you use XML file for your visualisations as XML contains 
 ## Using XML data
 
 * Download [XML dump](http://open.undg.org/data.tar.gz) in gz format
-* Use gunzip (in linux, mac) or [7-zip](http://www.7-zip.org/) to unzip the dump
+* Use gunzip (in linux, mac) or [7-zip](http://www.7-zip.org/) (in windows) to unzip the dump
 * You need to parse the XML by yourself to get the data. Note there are 2 major version - V1.05 and V2.02 and you will need to write two different parsers for different versions as they are different significantly. 
 
 ## Using CSV data
