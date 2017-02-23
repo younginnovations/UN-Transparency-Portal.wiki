@@ -39,4 +39,4 @@ There will be 3 different dumps of CSV - activities, transactions and budgets. *
 
 ## Queries
 
-If you have any query regarding the data, please create an [issue](https://github.com/younginnovations/UN-Transparency-Portal/issues/new) in the github. One of us will reply to you in the github itself. 
+If you have any query regarding the data, please create an [issue](https://github.com/younginnovations/UN-Transparency-Portal/issues/new) in the github. One of us will get back to you in the github itself. 
