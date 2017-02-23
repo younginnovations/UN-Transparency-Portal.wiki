@@ -1,4 +1,4 @@
-All the data from [UNDG Transparency Portal](http://open.undg.org) are made available in XML format. CSV format will be available soon. XML data are directly sourced from [IATI Registry](iatiregistry.org) for each of the listed UN agencies. 
+All the data from [UNDG Transparency Portal](http://open.undg.org) are made available in [XML dump](http://open.undg.org/data.tar.gz). CSV format will be available soon. XML data are directly sourced from [IATI Registry](iatiregistry.org) for each of the listed UN agencies. 
 
 The data from the following UN agencies and observers are available in the dump file.
 
