@@ -1,2 +1,2 @@
 
-[[Data Visualisation Contest]]
+[[Data Visualization Contest]]
