@@ -51,9 +51,9 @@ http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=XM-DAC
 
 ## Using CSV data
 
-There will be 3 different dumps of CSV - activities, transactions and budgets. **CSV Dump will be made available soon.**
+There will be 3 different dumps of CSV - activities, transactions and budgets. **CSV Dump will be made available soon.** You may also get the CSV data by yourself.
 
-* If you want to see how CSV looks, go here http://datastore.iatistandard.org/query/
+* Go to [Datastore CSV Query Builder](http://datastore.iatistandard.org/query/)
 * Select the appropriate options (activities/transactions/budgets) and UN agency/agencies you are interested in
 * Click download to get the data in CSV format. 
 
