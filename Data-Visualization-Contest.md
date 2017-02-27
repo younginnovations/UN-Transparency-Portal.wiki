@@ -25,7 +25,21 @@ It is recommended that you use XML file for your visualisations as XML contains 
 
 API is available from [datastore](http://datastore.iatistandard.org/docs/api/). You need to make sure that you use the right organisation identifier to get the UN data. 
 
-http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=41122&limit=10
+#### Finding the organisation identifier
+
+You may find the organisation identifier from IATI Registry. 
+
+* Go to [Publishers' list](https://iatiregistry.org/publisher) 
+* Search for the UN agency
+* Go to publisher's page e.g see [UNDP page](https://iatiregistry.org/publisher/undp)
+* You will see that UNDP has identifier "XM-DAC-41114"
+* Use this identifier to get the UNDP IATI data 
+
+http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=XM-DAC-41114 gives the 50 activities information of UNDP. Follow [API documentation](http://datastore.iatistandard.org/docs/api/#results-options) to get further results.
+
+If you want to get the UNDP activities for a country say Nepal, then you need to know the code for Nepal. You may see the country codes [here](http://iatistandard.org/202/codelists/Country/). 
+
+http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=XM-DAC-41114&recipient-country=NP gives 50 activities for which recipient-country is Nepal. 
 
 ## Using XML data
 
