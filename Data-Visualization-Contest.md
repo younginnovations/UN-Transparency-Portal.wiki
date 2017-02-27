@@ -35,6 +35,8 @@ You may find the organisation identifier from IATI Registry.
 * You will see that UNDP has identifier "XM-DAC-41114"
 * Use this identifier to get the UNDP IATI data 
 
+#### Examples
+
 http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=XM-DAC-41114 gives the 50 activities information of UNDP. Follow [API documentation](http://datastore.iatistandard.org/docs/api/#results-options) to get further results.
 
 If you want to get the UNDP activities for a country say Nepal, then you need to know the code for Nepal. You may see the country codes [here](http://iatistandard.org/202/codelists/Country/). 
