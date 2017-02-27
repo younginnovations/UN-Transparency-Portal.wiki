@@ -3,7 +3,7 @@ All the data from [UNDG Transparency Portal](http://open.undg.org) are made avai
 The data from the following UN agencies and observers are available in the dump file.
 
 * The World Bank
-* United Nations Children's Fund
+* [United Nations Children's Fund - 41122](https://iatiregistry.org/publisher/unicef)
 * United Nations World Food Programme
 * United Nations Development Programme
 * United Nations Central Emergency Response Fund
@@ -20,6 +20,12 @@ The data from the following UN agencies and observers are available in the dump 
 * Joint United Nations Programme on HIV/AIDS
 
 It is recommended that you use XML file for your visualisations as XML contains all the elements, maintaining the structure of the standard. However you will need to be aware of the standard and its elements. There are two major versions of IATI Standard - versions [1.05](http://iatistandard.org/105/activity-standard/iati-activities/iati-activity/) and [V2.02](http://iatistandard.org/202/activity-standard/iati-activities/iati-activity/).
+
+## Using API
+
+API is available from [datastore](http://datastore.iatistandard.org/docs/api/). You need to make sure that you use the right organisation identifier to get the UN data. 
+
+http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=41122&limit=10
 
 ## Using XML data
 
