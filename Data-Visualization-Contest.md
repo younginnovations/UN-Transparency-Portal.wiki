@@ -29,9 +29,8 @@ API is available from [datastore](http://datastore.iatistandard.org/docs/api/). 
 
 You may find the organisation identifier from IATI Registry. 
 
-* Go to [Publishers' list](https://iatiregistry.org/publisher) 
-* Search for the UN agency
-* Go to publisher's page e.g see [UNDP page](https://iatiregistry.org/publisher/undp)
+* Go to [Publishers' list](https://iatiregistry.org/publisher) and search for the UN agency
+* Go to publisher's page. For example, see [UNDP page](https://iatiregistry.org/publisher/undp)
 * You will see that UNDP has identifier "XM-DAC-41114"
 * Use this identifier to get the UNDP IATI data 
 
