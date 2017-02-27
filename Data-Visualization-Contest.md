@@ -2,22 +2,22 @@ All the data from [UNDG Transparency Portal](http://open.undg.org) are made avai
 
 The data from the following UN agencies and observers are available in the dump file.
 
-* The World Bank
+* [The World Bank](https://iatiregistry.org/publisher/worldbank)
 * [United Nations Children's Fund](https://iatiregistry.org/publisher/unicef)
-* United Nations World Food Programme
+* [United Nations World Food Programme](https://iatiregistry.org/publisher/wfp)
 * [United Nations Development Programme] (https://iatiregistry.org/publisher/undp)
 * [United Nations Central Emergency Response Fund](https://iatiregistry.org/publisher/cerf)
-* United Nations Population Fund
+* [United Nations Population Fund](https://iatiregistry.org/publisher/unfpa)
 * [United Nations Educational, Scientific and Cultural Organization](https://iatiregistry.org/publisher/unesco)
 * [United Nations Office for Project Services](https://iatiregistry.org/publisher/unops)
 * [UN Women](https://iatiregistry.org/publisher/unw)
 * [United Nations Office for the Coordination of Humanitarian Affairs](https://iatiregistry.org/publisher/unocha)
 * [UN-Habitat](https://iatiregistry.org/publisher/unhabitat)
-* International Fund for Agricultural Development
+* [International Fund for Agricultural Development](https://iatiregistry.org/publisher/ifad)
 * [UNITAID](https://iatiregistry.org/publisher/utd)
 * [United Nations Capital Development Fund](https://iatiregistry.org/publisher/uncdf)
-* International Labour Organization
-* Joint United Nations Programme on HIV/AIDS
+* [International Labour Organization](https://iatiregistry.org/publisher/ilo)
+* [Joint United Nations Programme on HIV/AIDS](https://iatiregistry.org/publisher/unaids)
 
 It is recommended that you use XML file for your visualisations as XML contains all the elements, maintaining the structure of the standard. However you will need to be aware of the standard and its elements. There are two major versions of IATI Standard - versions [1.05](http://iatistandard.org/105/activity-standard/iati-activities/iati-activity/) and [V2.02](http://iatistandard.org/202/activity-standard/iati-activities/iati-activity/).
 
