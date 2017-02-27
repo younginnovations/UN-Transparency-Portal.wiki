@@ -6,16 +6,16 @@ The data from the following UN agencies and observers are available in the dump 
 * [United Nations Children's Fund](https://iatiregistry.org/publisher/unicef)
 * United Nations World Food Programme
 * [United Nations Development Programme] (https://iatiregistry.org/publisher/undp)
-* United Nations Central Emergency Response Fund
+* [United Nations Central Emergency Response Fund](https://iatiregistry.org/publisher/cerf)
 * United Nations Population Fund
-* United Nations Educational, Scientific and Cultural Organization
-* United Nations Office for Project Services
-* UN Women
-* United Nations Office for the Coordination of Humanitarian Affairs
-* UN-Habitat
+* [United Nations Educational, Scientific and Cultural Organization](https://iatiregistry.org/publisher/unesco)
+* [United Nations Office for Project Services](https://iatiregistry.org/publisher/unops)
+* [UN Women](https://iatiregistry.org/publisher/unw)
+* [United Nations Office for the Coordination of Humanitarian Affairs](https://iatiregistry.org/publisher/unocha)
+* [UN-Habitat](https://iatiregistry.org/publisher/unhabitat)
 * International Fund for Agricultural Development
-* UNITAID
-* United Nations Capital Development Fund
+* [UNITAID](https://iatiregistry.org/publisher/utd)
+* [United Nations Capital Development Fund](https://iatiregistry.org/publisher/uncdf)
 * International Labour Organization
 * Joint United Nations Programme on HIV/AIDS
 
