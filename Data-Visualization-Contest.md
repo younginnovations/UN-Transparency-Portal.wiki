@@ -3,9 +3,9 @@ All the data from [UNDG Transparency Portal](http://open.undg.org) are made avai
 The data from the following UN agencies and observers are available in the dump file.
 
 * The World Bank
-* [United Nations Children's Fund - 41122](https://iatiregistry.org/publisher/unicef)
+* [United Nations Children's Fund](https://iatiregistry.org/publisher/unicef)
 * United Nations World Food Programme
-* United Nations Development Programme
+* [United Nations Development Programme] (https://iatiregistry.org/publisher/undp)
 * United Nations Central Emergency Response Fund
 * United Nations Population Fund
 * United Nations Educational, Scientific and Cultural Organization
