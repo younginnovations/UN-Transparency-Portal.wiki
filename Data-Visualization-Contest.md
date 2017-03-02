@@ -1,4 +1,4 @@
-All the data from [UNDG Transparency Portal](http://open.undg.org) are made available in [XML dump](http://open.undg.org/data.tar.gz). CSV format will be available soon. XML data are directly sourced from [IATI Registry](iatiregistry.org) for each of the listed UN agencies. 
+All the data from [UNDG Transparency Portal](http://open.undg.org) are made available in [XML dump](http://open.undg.org/data.tar.gz). CSV format could be generated from datastore as explained below. XML data are directly sourced from [IATI Registry](iatiregistry.org) for each of the listed UN agencies. 
 
 The data from the following UN agencies and observers are available in the dump file.
 
@@ -50,7 +50,7 @@ http://datastore.iatistandard.org/api/1/access/activity.xml?reporting-org=XM-DAC
 
 ## Using CSV data
 
-There will be 3 different dumps of CSV - activities, transactions and budgets. **CSV Dump will be made available soon.** You may also get the CSV data by yourself.
+There are 3 different tyoes of CSV - activities, transactions and budgets. Follow the process below to get the CSV data. 
 
 * Go to [Datastore CSV Query Builder](http://datastore.iatistandard.org/query/)
 * Select the appropriate options (activities/transactions/budgets) and UN agency/agencies you are interested in
